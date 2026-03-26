@@ -1,0 +1,59 @@
+/* Cylinder navbar styling */
+.cylinder-navbar {
+  border-radius: 50px;
+  background-color: #f8f9fa;
+  padding: 10px 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  position:fixed;
+  z-index: 1;
+  
+}
+.overflow{
+  overflow: hidden;
+}
+
+.logo{
+  max-height: 50px;
+  margin-right: 10px;
+}
+.navbar-nav .nav-link {
+  color: #555;
+  font-size: 16px;
+  padding: 10px 15px;
+  border-radius: 25px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #fff;
+  background-color: #000000;
+}
+
+.navbar-brand {
+  font-size: 24px;
+  font-weight: bold;
+  color: #000000;
+}
+
+.navbar-brand:hover {
+  color: #000000;
+}
+
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%280, 0, 0, 0.5%29' stroke-width='2' linecap='round' linejoin='round' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+.edit{
+  display: flex;
+  justify-content: end;
+  
+}
+.space{
+  width: 1200px;
+ display: flex;
+left: 160px;
+top: 20px;
+}

@@ -1,0 +1,210 @@
+/* Home Page Styling */
+.container {
+max-width: 1200px;
+overflow: hidden;
+position:  relative;
+top: 70px;
+}
+.koko{
+background-color: #F3F2EB;
+}
+h1 {
+font-size: 4.5rem;
+margin-bottom: 1rem;
+}
+
+h2 {
+font-size: 1.5rem;
+margin-top: 2rem;
+}
+
+p {
+font-size: 1.50rem;
+}
+
+blockquote {
+font-size: 1rem;
+border-left: 5px solid #007bff;
+padding-left: 1rem;
+margin-left: 0;
+}
+
+img {
+border-radius: 10px;
+margin-top: 1rem;
+}
+
+.btn-sucess{
+margin-top: 1rem;
+border-radius: 30px;
+}
+.image{
+justify-content: center;
+display: flex;
+height: 100px;
+}
+
+.btn-dark{
+font-size: small;
+}
+.size{
+height: 240px;
+width: 220px;
+}
+.text-align{
+position: relative;
+left: 260px;
+top: -240px;
+
+}
+.para{
+font-size: medium;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Home Page Styling */
+.container {
+    max-width: 1200px;
+  }
+  .koko{
+    background-color: #F3F2EB;
+  }
+  h1 {
+    font-size: 4.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+    margin-top: 2rem;
+  }
+  
+  p {
+    font-size: 1.50rem;
+  }
+  
+  blockquote {
+    font-size: 1rem;
+    border-left: 5px solid #007bff;
+    padding-left: 1rem;
+    margin-left: 0;
+  }
+  
+  img {
+    border-radius: 10px;
+    margin-top: 1rem;
+  }
+  
+  .btn-sucess{
+    margin-top: 1rem;
+    border-radius: 30px;
+  }
+  .image{
+    justify-content: center;
+    display: flex;
+    height: 100px;
+  }
+  
+.btn-dark{
+  font-size: small;
+}
+.size{
+  height: 240px;
+  width: 220px;
+}
+.text-align{
+  position: relative;
+  left: 260px;
+  top: -240px;
+  
+}
+.para{
+  font-size: medium;
+}
+
+
+
+
+
+
+
+
+
+
+/* Footer Styling */
+.footer {
+  background-color: #f8f9fa;
+  padding: 20px 0;
+}
+
+.logo {
+  max-height: 50px;
+  margin-right: 10px;
+}
+
+.navbar-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  position: relative;
+  top: 10px;
+}
+
+.social-icon {
+  margin-left: 15px;
+  font-size: 1.5rem;
+  color: #333;
+  position: relative;
+  right: 310px;
+  top: 30px;
+}
+
+.social-icon:hover {
+  color: #007bff;
+}
+
+p {
+  margin: 10px;
+}
+
+hr {
+  border-top: 1px solid #ccc;
+  margin: 20px 0;
+}
+
+.text-center p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.align-items-left{
+  position: relative;
+  left:180px;
+}

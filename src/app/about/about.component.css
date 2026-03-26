@@ -1,0 +1,80 @@
+/* About Page Styling */
+.about-container {
+    background-color: #F3F2EB;
+    padding: 150px;
+    overflow: auto;
+    
+  }
+  
+  .content-wrapper {
+    max-width: 1200px;
+    margin: auto;
+  }
+  
+  h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-align: left;
+  }
+  
+  p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    text-align: justify;
+  }
+  
+
+
+
+
+/* Footer Styling */
+.footer {
+  background-color: #f8f9fa;
+  padding: 20px 0;
+  }
+  
+  .logo {
+  max-height: 50px;
+  margin-right: 10px;
+  }
+  
+  .navbar-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  position: relative;
+  top: 10px;
+  }
+  
+  .social-icon {
+  margin-left: 15px;
+  font-size: 1.5rem;
+  color: #333;
+  position: relative;
+  right: 310px;
+  top: 30px;
+  }
+  
+  .social-icon:hover {
+  color: #007bff;
+  }
+  
+  p {
+  margin: 10px;
+  }
+  
+  hr {
+  border-top: 1px solid #ccc;
+  margin: 20px 0;
+  }
+  
+  .text-center p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #333;
+  }
+  
+  .align-items-left{
+  position: relative;
+  left:180px;
+  }
+  

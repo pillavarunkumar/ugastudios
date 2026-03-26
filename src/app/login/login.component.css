@@ -1,0 +1,136 @@
+/* General Styles */
+body {
+    background-color: #F3F2EB;
+}
+
+/* Section Styling */
+.section {
+    position: relative;
+    background-color: #F3F2EB;
+    padding: 120px 0;
+}
+
+
+.bg-theme-color-light {
+    background-color: #F3F2EB;
+}
+
+/* Container Styling */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Row Styling */
+.row {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+/* Column Styling */
+.col-lg-6 {
+    display: flex;
+    align-items: center;
+}
+
+.col-lg-6.mb-5 {
+    margin-bottom: 0;
+}
+
+.text-white {
+    color: #ffffff;
+}
+
+.text-dark {
+    color: #000000;
+}
+
+.text-align-end {
+    text-align: end;
+}
+
+.text-align-start {
+    text-align: start;
+}
+
+/* Image Styling */
+.img {
+    max-width: 150px;
+    margin-right: 20px;
+    
+}
+
+.imglogo {
+    max-width: 150px;
+    margin-right: 20px;
+}
+
+/* Form Styling */
+.box {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.d-inline-block {
+    display: inline-block;
+}
+
+/* Button Styling */
+.btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+}
+
+.btn-lg {
+    padding: 0.75rem 1.25rem;
+}
+
+/* Modal Styling */
+.modal-content {
+    background-color: #ffffff;
+}
+
+.modal-header {
+    border-bottom: 1px solid #e9ecef;
+}
+
+.modal-footer {
+    border-top: 1px solid #e9ecef;
+}
+
+.modal-title {
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.btn-close {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+}
+
+/* Form Group Styling */
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-control {
+    border: 1px solid #ced4da;
+    border-radius: 0.25rem;
+    padding: 0.75rem 1.25rem;
+}
+
+.form-label {
+    font-weight: 500;
+}
+
+.create {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.create:hover {
+    text-decoration: underline;
+}

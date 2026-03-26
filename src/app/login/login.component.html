@@ -1,0 +1,86 @@
+<div class="section bg-theme-color-light overlay-dark overlay-opacity-8 bg-cover lazy" data-loaded="true" style="background-image: url();">
+    <div class="container"> 
+        <div class="row text-center-md text-center-xs d-middle justify-content-start">
+            
+            <div class="col-12 col-lg-6 mb-5 text-white aos-init aos-animate matter" data-aos="fade-in" data-aos-delay="0" data-aos-offset="0">
+                <!-- main title -->
+                <h1 class="display-4 fw-bold mb-0">
+                    <span class="d-inline-block">
+                        <span class="h6 fw-normal d-block text-align-end text-center-xs">
+                    
+                        </span>
+                        <img src="/logo.png" class="img">
+                        <span class="text-dark">Ugastudios</span> 
+                    </span>
+                </h1>
+                
+                <!-- slogan -->
+               
+            </div>
+            <div class=" box col-12 col-lg-6 block text-align-end text-center-md text-center-xs aos-init aos-animate" data-aos="fade-in" data-aos-delay="50" data-aos-offset="0">
+                <div class="d-inline-block bg-white shadow-primary-xs rounded p-4 p-md-5 w-100 max-w-450 text-align-start">
+                    
+                    <h2 class="h1 mb-5" align="center">
+                        <i class="fi fi-homeadvisor"></i> 
+                        <span class="d-inline-block px-2">Login</span>
+                    </h2>
+                    <form novalidate="" class="bs-validate" [formGroup]="loginform" (ngSubmit)="checklogin()">
+                        <div class="form-floating mb-3">
+                            <input placeholder="Username" id="s_address" type="text" value="" class="form-control" formControlName="username">
+                            <label for="s_address">Username</label>
+                        </div>
+                        <div class="form-floating mb-3">
+                            <input placeholder="Password" id="s_address" type="password" value="" class="form-control"  formControlName="password">
+                            <label for="s_address">Password</label>
+                        </div>
+                        <button type="submit" class="btn w-100 btn-lg btn-success bg-gradient-danger">
+                            <i class="fi fi-search"></i>
+                            Login
+                        </button>
+                        <br><br>
+                        <p align="center" data-bs-target="#mymodal" data-bs-toggle="modal"><a routerLink="" class="create">create new account</a></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="mymodal">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h1 class="modal-title">Sign up</h1>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <form action="" ngNativeValidate>
+                    <div class="form-group">
+                        <label for="" class="form-label">username</label>
+                        <input type="text" class="form-control" placeholder="username" pattern="[a-zA-Z]{5,}" [(ngModel)]="username" name="uname">
+                    </div>
+                    <div class="form-group">
+                        <label for="" class="form-label">password</label>
+                        <input type="password" class="form-control" placeholder="password" pattern="[a-zA-Z0-9]{8,}" [(ngModel)]="password" name="pwd">
+                    </div>
+                    <div class="form-group">
+                        <label for="" class="form-label">Confirm password</label>
+                        <input type="password" class="form-control" placeholder="Confirm password"  [(ngModel)]="confirmpassword" name="cpwd">
+                    </div>
+                    <div class="form-group">
+                        <label for="" class="form-label">email</label>
+                        <input type="email" class="form-control" placeholder="Enter email" [(ngModel)]="email" name="emi">
+                    </div>
+                    <div class="form-group">
+                        <label for="" class="form-label">Contact number</label>
+                        <input type="text" class="form-control" placeholder="contact number" pattern="[0-9]{10}" [(ngModel)]="contact" name="num">
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-success" (click)="signup()">create account</button>
+                <button class="btn btn-danger" data-bs-dismiss="modal">cancel</button>
+            </div>
+        </div>
+    </div>
+</div> 

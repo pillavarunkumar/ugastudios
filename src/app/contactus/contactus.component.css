@@ -1,0 +1,182 @@
+.contact-us-container {
+  background-color:#F3F2EB ; /* Light cream background */
+  padding: 20px;
+  max-width: 600px;
+  margin: auto;
+  margin-top: 150px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.form-control {
+  width: 100%;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+
+.error {
+  color: #d9534f; /* Red color for error messages */
+  font-size: 0.9rem;
+}
+
+.btn-submit {
+  background-color: #28a745; /* Green background color */
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn-submit:disabled {
+  background-color: #6c757d; /* Disabled button color */
+}
+
+
+
+
+
+
+/* Footer Styling */
+.footer {
+background-color: #f8f9fa;
+padding: 20px 0;
+}
+
+.logo {
+max-height: 50px;
+margin-right: 10px;
+}
+
+.navbar-title {
+font-size: 1.5rem;
+font-weight: bold;
+position: relative;
+top: 10px;
+}
+
+.social-icon {
+margin-left: 15px;
+font-size: 1.5rem;
+color: #333;
+position: relative;
+right: 310px;
+top: 30px;
+}
+
+.social-icon:hover {
+color: #007bff;
+}
+
+p {
+margin: 10px;
+}
+
+hr {
+border-top: 1px solid #ccc;
+margin: 20px 0;
+}
+
+.text-center p {
+margin: 0;
+font-size: 0.9rem;
+color: #333;
+}
+
+.align-items-left{
+position: relative;
+left:180px;
+}
+body{padding-top:20px;}
+
+
+@media only screen and (min-width: 768px){
+body:not(.layout-admin) .section, body:not(.layout-admin) section {
+    padding: 100px 0;
+}
+}
+.imglogo{
+    height: 200px;
+    width: 200px;
+}
+.d-middle {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.opacity-8,.overlay-opacity-8:after {
+    opacity: .8
+}
+
+opacity-8, .overlay-opacity-8:after {
+    opacity: .8;
+}
+.overlay-dark-hover:hover:after, .overlay-dark:after {
+    background: #F3F2EB;
+}
+.overlay-dark-hover:after, .overlay-dark:after, .overlay-light-hover:after, .overlay-light:after {
+    bottom: 0;
+    content: "";
+    height: 100%;
+    left: 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 100%;
+    z-index: 0;
+}
+
+
+.bg-cover {
+    background-position: 50%!important;
+    background-repeat: no-repeat!important;
+    background-size: cover!important;
+}
+.overlay-dark, .overlay-dark-hover, .overlay-light, .overlay-light-hover {
+    position: relative;
+}
+#overlay-default, .overlay-dark, .overlay-dark-hover:after, .overlay-default, .overlay-light, .overlay-light-hover:after {
+    transition: all .2s ease;
+}
+.section, section {
+    position: relative;
+    word-break: break-word;
+    height: 100vh;
+}
+
+.overlay-dark>*, .overlay-light>* {
+    position: relative;
+    z-index: 1;
+}
+/*  */
+.matter{
+    position: relative;
+    top:200px;
+    left: 170px;
+    
+}
+.box{
+    position: relative;
+   top: 200px;
+   width: 450px;
+}
+.create{
+    color: grey;
+}
